@@ -1,21 +1,21 @@
 let data = [
     {
-        song: 'jfKfPfyJRdk',
+        song: 'rFZHOHl-L8A',
         name: '🌏 lofi hip hop radio - beats to relax/study to',
         bg: 'https://i.pinimg.com/originals/7a/c7/1e/7ac71e72373b0fb270b3a6d72e44eea3.gif',
     },
     {
-        song: 'rPjez8z61rI',
+        song: 'VAlMDl00mYY',
         name: '🌍 coffee shop radio // 24/7 lofi hip-hop beats 💌',
         bg: 'https://i.gifer.com/2swA.gif'
     },
     {
-        song: 'hLu2dC1kodI',
-        name: '🌎 Jazz Piano Music - Relaxing Slow Jazz 24/7 for Work, Sleep, Study and Relax 💦',
+        song: 'A8jDx9TLMQc',
+        name: '🌐 relaxing jazz music - cozy radio to study/chill to',
         bg: 'https://i.pinimg.com/originals/34/16/fc/3416fc4113b69a0bf1cc75a772c4b5c4.gif'
     },
     {
-        song: 'vysYlya7-nM',
+        song: 'E2vONfzoyRI',
         name: '🌍 jazz/lofi hip hop radio🌱chill beats to relax/study to [LIVE 24/7]',
         bg: 'https://c.tenor.com/wch_imF_RLUAAAAC/lofi.gif'
     }
